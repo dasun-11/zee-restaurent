@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ZEE Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="top-bar">
+        <img src="https://via.placeholder.com/50" class="logo">
+        <h1>Dasun Restaurant</h1>
+        <button onclick="toggleMode()">🌙</button>
+    </div>
+    <p>Best Food in Town</p>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h2>Delicious Meals Everyday 😋</h2>
+    <a href="https://wa.me/+94760791429" target="_blank">
+        <button>Order via WhatsApp</button>
+    </a>
+</section>
+
+<!-- MENU -->
+<section class="menu">
+    <h2>Our Menu</h2>
+
+    <div class="menu-container">
+
+        <div class="item">
+            <img src="https://source.unsplash.com/300x200/?kottu">
+            <h3>Chicken Kottu</h3>
+            <p>rs600</p>
+            <a href="https://wa.me/+94760791429?text=I want Chicken Kottu">
+                <button>Order</button>
+            </a>
+        </div>
+
+        <div class="item">
+            <img src="https://source.unsplash.com/300x200/?fried-rice">
+            <h3>Fried Rice</h3>
+            <p>rs700</p>
+            <a href="https://wa.me/+94760791429?text=I want Fried Rice">
+                <button>Order</button>
+            </a>
+        </div>
+
+        <div class="item">
+            <img src="https://source.unsplash.com/300x200/?pasta">
+            <h3>rice & curry</h3>
+            <p>rs300</p>
+            <a href="https://wa.me/+94760791429?text=I want Pasta">
+                <button>Order</button>
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- PAYMENT -->
+<section class="payment">
+    <h2>Payment Options</h2>
+    <p>💵 Cash / PayNow / Bank Transfer</p>
+    <img src="https://via.placeholder.com/200" alt="QR Code">
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+    <h2>Contact Us</h2>
+    <p>📞 +94 760791429</p>
+    <p>📍 Singapore</p>
+</section>
+
+<script>
+function toggleMode() {
+    document.body.classList.toggle("light");
+}
+</script>
+
+</body>
+</html>
